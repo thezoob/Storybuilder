@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Storybuilder Terminal</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="monitor" id="monitor">
+      <div class="bezel">
+        <div class="bezel-header">
+          <span class="brand">STORYBUILDER-80</span>
+          <span class="power-light" aria-hidden="true"></span>
+        </div>
+        <main class="terminal" id="terminal" tabindex="0" aria-label="Storybuilder terminal">
+          <div class="scanlines"></div>
+          <div class="glass"></div>
+          <div class="vignette"></div>
+          <div class="hint" id="hint">Press any key to begin</div>
+          <pre class="output" aria-live="polite"><span id="outputText"></span><span class="cursor" aria-hidden="true">█</span></pre>
+        </main>
+      </div>
+      <div class="control-panel">
+        <div class="dial-group">
+          <div
+            class="dial"
+            id="brightnessDial"
+            role="slider"
+            tabindex="0"
+            aria-label="Brightness"
+            aria-valuemin="85"
+            aria-valuemax="115"
+            aria-valuenow="100"
+          ></div>
+          <span>Brightness</span>
+        </div>
+        <div class="dial-group">
+          <div
+            class="dial"
+            id="contrastDial"
+            role="slider"
+            tabindex="0"
+            aria-label="Contrast"
+            aria-valuemin="85"
+            aria-valuemax="125"
+            aria-valuenow="100"
+          ></div>
+          <span>Contrast</span>
+        </div>
+        <div class="toggle-group">
+          <span>Mode</span>
+          <button id="modeToggle" class="toggle" type="button" aria-pressed="false"></button>
+          <span class="mode-label" id="modeLabel">Story</span>
+        </div>
+        <div class="toggle-group">
+          <span>Read Aloud</span>
+          <button id="ttsToggle" class="toggle" type="button" aria-pressed="false"></button>
+        </div>
+        <div class="button-row">
+          <button class="panel-button" id="powerButton" type="button">Power</button>
+          <button class="panel-button" id="resetButton" type="button">Reset</button>
+          <button class="panel-button" id="saveButton" type="button">Save</button>
+        </div>
+        <div class="speaker"></div>
+      </div>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
